@@ -22,21 +22,35 @@
   <div id="mapYandex"></div>
 </main>
 <script type="module" src="js/nav.js"></script>
-<script src="https://api-maps.yandex.ru/2.1/?apikey=04b6f38b-038d-4dd6-88bd-08361419d5de&lang=ru_RU"></script>
 <script>
-  ymaps.ready(function() {
-    var myMap = new ymaps.Map("mapYandex", {
-      center: [54.5138, 36.2612],
-      zoom: 13
-    });
-    var points = [
-      { coords: [54.5138, 36.2612], text: "Пункт аренды: Калуга, центр" },
-      { coords: [54.5240, 36.2740], text: "Пункт аренды: Калуга, вокзал" }
-    ];
-    points.forEach(function(p) {
-      myMap.geoObjects.add(new ymaps.Placemark(p.coords, { balloonContent: p.text }));
-    });
-  });
+(async function() {
+  try {
+    const res = await fetch('/api/config');
+    const config = await res.json();
+    if (!config.ymapsKey) return;
+
+    const script = document.createElement('script');
+    script.src = `https://api-maps.yandex.ru/2.1/?apikey=${config.ymapsKey}&lang=ru_RU`;
+    script.onload = function() {
+      ymaps.ready(function() {
+        var myMap = new ymaps.Map("mapYandex", {
+          center: [54.5138, 36.2612],
+          zoom: 13
+        });
+        var points = [
+          { coords: [54.5138, 36.2612], text: "Пункт аренды: Калуга, центр" },
+          { coords: [54.5240, 36.2740], text: "Пункт аренды: Калуга, вокзал" }
+        ];
+        points.forEach(function(p) {
+          myMap.geoObjects.add(new ymaps.Placemark(p.coords, { balloonContent: p.text }));
+        });
+      });
+    };
+    document.body.appendChild(script);
+  } catch (e) {
+    console.error('Failed to load map config', e);
+  }
+})();
 </script>
 </body>
 </html>

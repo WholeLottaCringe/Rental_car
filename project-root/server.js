@@ -19,6 +19,10 @@ app.use('/', carsModule.router);
 app.use('/', rentalRouter);
 app.use('/', reviewsRouter);
 
+app.get('/api/config', (req, res) => {
+  res.json({ ymapsKey: process.env.YMAPS_API_KEY || '' });
+});
+
 app.listen(3001, () => {
   console.log('Server running at http://localhost:3001');
 });
