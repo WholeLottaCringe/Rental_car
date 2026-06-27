@@ -1,0 +1,105 @@
+/* === Страница аренды (rental.html) === */
+body {
+  background: #f7f8fa;
+}
+h1 {
+  text-align: center;
+  margin: 38px 0 28px 0;
+  font-size: 2.1em;
+  font-weight: 600;
+}
+#carInfo {
+  max-width: 420px;
+  margin: 0 auto 22px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px #0001;
+  padding: 22px 18px 12px 18px;
+  text-align: center;
+  font-size: 1.12em;
+  color: #223;
+}
+#carInfo img {
+  max-width: 160px;
+  border-radius: 7px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 6px #0001;
+}
+form#rentalForm {
+  max-width: 440px;
+  margin: 0 auto 36px auto;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 2px 18px #0001;
+  padding: 32px 30px 26px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+form#rentalForm input[type="text"],
+form#rentalForm input[type="datetime-local"] {
+  padding: 10px 13px;
+  border: 1px solid #ccd;
+  background: #fcfcfd;
+  border-radius: 7px;
+  font-size: 1.06em;
+  margin-top: 4px;
+  margin-bottom: 0;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border .15s, box-shadow .15s;
+}
+form#rentalForm input:focus {
+  border-color: #aab;
+  box-shadow: 0 0 0 2px #e1e6ff;
+  outline: none;
+}
+form#rentalForm label {
+  font-size: 1em;
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 2px;
+  display: block;
+}
+form#rentalForm button[type="submit"] {
+  padding: 12px 0;
+  background: linear-gradient(90deg, #3b82f6 60%, #60a5fa 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.13em;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #3b82f610;
+  letter-spacing: 0.04em;
+  transition: background .18s, box-shadow .18s;
+  margin-top: 7px;
+}
+form#rentalForm button[type="submit"]:hover, 
+form#rentalForm button[type="submit"]:focus {
+  background: linear-gradient(90deg, #2563eb 60%, #60a5fa 100%);
+  box-shadow: 0 4px 14px #3b82f625;
+}
+#priceInfo {
+  color: #2563eb;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 1.07em;
+}
+#rentalResult {
+  margin-top: 8px;
+  color: #c2410c;
+  font-weight: 500;
+  font-size: 1em;
+}
+@media (max-width: 600px) {
+  #carInfo,
+  form#rentalForm {
+    max-width: 98vw;
+    padding: 16px 3vw 16px 3vw;
+  }
+  h1 {
+    font-size: 1.3em;
+    margin: 22px 0 16px 0;
+  }
+}

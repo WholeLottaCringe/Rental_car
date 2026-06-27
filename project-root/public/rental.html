@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Аренда автомобиля</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/rental.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Главная</a>
+    <span id="loginNav"><a href="login.html">Войти</a></span>
+    <span id="profileNav" style="display:none"><a href="profile.html">Профиль</a></span>
+    <span id="logoutNav" style="display:none"><a href="#">Выйти</a></span>
+    <a href="cars.html">Автомобили</a>
+    <a href="reviews.html">Отзывы</a>
+    <a href="map.html">Карта</a>
+    <a href="about.html">О сервисе</a>
+  </nav>
+  <h1>Аренда автомобиля</h1>
+  <div id="carInfo"></div>
+  <form id="rentalForm">
+    <input type="text" id="city" placeholder="Город" required>
+    <label>Дата и время начала: <input type="datetime-local" id="start_date" required></label>
+    <label>Дата и время окончания: <input type="datetime-local" id="end_date" required></label>
+    <div id="priceInfo"></div>
+    <button type="submit">Забронировать</button>
+    <div id="rentalResult"></div>
+  </form>
+  <script type="module" src="js/rental.js"></script>
+  <script type="module" src="js/nav.js"></script>
+</body>
+</html>

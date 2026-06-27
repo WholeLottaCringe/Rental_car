@@ -1,0 +1,15 @@
+/* === Личный кабинет (profile.html) === */
+#profileInfo, #rentalsList {
+  margin-bottom: 28px;
+}
+#rentalsList > div {
+  background: #f6f7fa;
+  border: 1px solid #e0e2e5;
+  border-radius: 7px;
+  padding: 14px 14px 13px 20px;
+  margin-bottom: 13px;
+  box-shadow: 0 1.5px 8px #0001;
+}
+#rentalsList button {
+  margin: 5px 6px 0 0;
+}

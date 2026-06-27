@@ -1,0 +1,191 @@
+/* ==== СБРОС И БАЗОВЫЕ СТИЛИ ==== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+  background: #f7f8fa;
+  color: #222;
+  font-size: 17px;
+}
+main {
+  max-width: 800px;
+  margin: 35px auto 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 32px 32px 24px 32px;
+  box-shadow: 0 7px 32px #0001;
+}
+h1, h2, h3 {
+  font-weight: 600;
+  margin-top: 0;
+}
+h1 { font-size: 2.2rem; margin-bottom: 22px; }
+h2 { font-size: 1.35rem; margin-bottom: 12px; }
+h3 { font-size: 1.1rem; margin-bottom: 9px; }
+ul, ol {
+  margin-left: 24px;
+  margin-bottom: 18px;
+}
+/* ==== НАВИГАЦИЯ ==== */
+nav {
+  background: #fff;
+  border-bottom: 1px solid #e4e6ea;
+  box-shadow: 0 3px 16px #0001;
+  padding: 0 0 0 10px;
+  font-size: 18px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  margin-bottom: 0;
+}
+nav, nav ul {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 56px;
+}
+nav a, nav span a {
+  display: block;
+  color: #222;
+  text-decoration: none;
+  padding: 0 20px;
+  line-height: 54px;
+  border-bottom: 2px solid transparent;
+  transition: background .18s, color .15s, border .18s;
+  font-weight: 500;
+  font-size: 17px;
+}
+nav a:hover, nav span a:hover {
+  background: #f2f3f7;
+  color: #222;
+  border-bottom: 2px solid #bbb;
+}
+nav a.active, nav span a.active {
+  color: #1a1a1a;
+  border-bottom: 2.5px solid #888;
+  background: #f6f6f9;
+}
+nav span { display: inline; }
+/* ==== ФОРМЫ ==== */
+form {
+  margin: 18px 0 30px 0;
+}
+input[type="text"], input[type="email"], input[type="password"], 
+input[type="tel"], input[type="datetime-local"], textarea, select {
+  padding: 8px 12px;
+  border: 1px solid #ccd;
+  background: #fcfcfd;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 13px;
+  margin-top: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border .15s, box-shadow .15s;
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #aab;
+  box-shadow: 0 0 0 2px #e1e6ff;
+}
+label {
+  font-size: 1rem;
+  margin-bottom: 6px;
+  display: block;
+  color: #444;
+}
+/* ==== КНОПКИ ==== */
+button, input[type="submit"] {
+  background: #e8eaf0;
+  color: #181a1c;
+  border: 1px solid #bcbec1;
+  border-radius: 6px;
+  padding: 9px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background .15s, border .15s, color .15s, box-shadow .13s;
+  margin-top: 8px;
+  margin-bottom: 0;
+  display: inline-block;
+  box-shadow: 0 1px 2px #0001;
+}
+button:hover, input[type="submit"]:hover {
+  background: #d3d7e1;
+  border-color: #a0a2a7;
+  color: #151617;
+}
+button:active, input[type="submit"]:active {
+  background: #bfc3cd;
+  color: #181a1c;
+}
+button:disabled, input[type="submit"]:disabled {
+  background: #f1f2f4;
+  color: #999;
+  border-color: #e0e1e2;
+  cursor: not-allowed;
+}
+/* ==== СПЕЦИАЛЬНЫЕ БЛОКИ ==== */
+#navigator-block, .navigator-block {
+  background: #f6f7fa;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 28px 0 24px 0;
+  border: 1px solid #e2e4e8;
+}
+#priceInfo, .price-info {
+  color: #27436e;
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 10px;
+}
+/* ==== УВЕДОМЛЕНИЯ ==== */
+#rentalResult, #reviewResult, #registerResult, #loginResult, #passwordResult {
+  margin-top: 11px;
+  color: #b11414;
+  font-size: 1rem;
+}
+.success, .msg-success {
+  color: #178b2d;
+  font-weight: 500;
+}
+/* ==== МЕЛОЧИ ==== */
+a {
+  color: #2d3d89;
+  text-decoration: underline;
+  transition: color .13s;
+}
+a:hover {
+  color: #16205a;
+  text-decoration: underline;
+}
+textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+::-webkit-scrollbar {
+  width: 9px;
+  background: #f2f2f4;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2e3e7;
+  border-radius: 8px;
+}
+/* ==== АДАПТИВ ==== */
+@media (max-width: 700px) {
+  main {
+    padding: 18px 5vw 12px 5vw;
+  }
+  nav {
+    font-size: 16px;
+    height: 50px;
+  }
+  nav a, nav span a {
+    font-size: 15px;
+    padding: 0 12px;
+    line-height: 48px;
+  }
+}

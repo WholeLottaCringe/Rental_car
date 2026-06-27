@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Вход на сайт</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Главная</a>
+    <span id="loginNav"><a href="login.html" class="active">Вход</a></span>
+    <span id="profileNav" style="display:none"><a href="profile.html">Профиль</a></span>
+    <span id="logoutNav" style="display:none"><a href="#">Выйти</a></span>
+    <a href="cars.html">Автомобили</a>
+    <a href="reviews.html">Отзывы</a>
+    <a href="map.html">Карта</a>
+    <a href="about.html">О сервисе</a>
+  </nav>
+<main>
+  <h1>Вход</h1>
+  <form id="loginForm">
+    <input type="email" id="email" placeholder="Email" required><br>
+    <input type="password" id="password" placeholder="Пароль" required><br>
+    <button type="submit">Войти</button>
+  </form>
+  <div id="loginResult"></div>
+  <p>Нет аккаунта? <a href="register.html">Зарегистрируйтесь!</a></p>
+</main>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/nav.js"></script>
+</body>
+</html>

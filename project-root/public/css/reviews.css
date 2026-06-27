@@ -1,0 +1,22 @@
+/* === Страница отзывов (reviews.html) === */
+#reviewsList > div {
+  border-bottom: 1px solid #edeef1;
+  margin: 6px 0;
+  padding: 9px 0 6px 0;
+  color: #222;
+}
+.star-view span,
+.star-select span {
+  pointer-events: none;
+}
+.star-select {
+  user-select: none;
+  transition: color .12s;
+  position: relative;
+}
+.star-select:hover {
+  filter: brightness(1.15);
+}
+.star-half, .star-full {
+  pointer-events: auto !important;
+}

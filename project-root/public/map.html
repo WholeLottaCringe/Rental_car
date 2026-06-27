@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Карта</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Главная</a>
+    <span id="loginNav"><a href="login.html">Войти</a></span>
+    <span id="profileNav" style="display:none"><a href="profile.html">Профиль</a></span>
+    <span id="logoutNav" style="display:none"><a href="#">Выйти</a></span>
+    <a href="cars.html">Автомобили</a>
+    <a href="reviews.html">Отзывы</a>
+    <a href="map.html" class="active">Карта</a>
+    <a href="about.html">О сервисе</a>
+  </nav>
+<main>
+  <h1>Карта пунктов аренды</h1>
+  <div id="mapYandex"></div>
+</main>
+<script type="module" src="js/nav.js"></script>
+<script src="https://api-maps.yandex.ru/2.1/?apikey=04b6f38b-038d-4dd6-88bd-08361419d5de&lang=ru_RU"></script>
+<script>
+  ymaps.ready(function() {
+    var myMap = new ymaps.Map("mapYandex", {
+      center: [54.5138, 36.2612],
+      zoom: 13
+    });
+    var points = [
+      { coords: [54.5138, 36.2612], text: "Пункт аренды: Калуга, центр" },
+      { coords: [54.5240, 36.2740], text: "Пункт аренды: Калуга, вокзал" }
+    ];
+    points.forEach(function(p) {
+      myMap.geoObjects.add(new ymaps.Placemark(p.coords, { balloonContent: p.text }));
+    });
+  });
+</script>
+</body>
+</html>
